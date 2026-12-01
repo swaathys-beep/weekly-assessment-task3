@@ -1,0 +1,801 @@
+application_date,income,coapplicant_income,loan_amount,credit_score,employment_type,education,property_area,married,dependents,loan_approved
+2023-04-08,53734.0,10559.0,122758.0,661.0,Business,Graduate,Semiurban,Yes,2,0
+2025-04-27,,21500.0,214823.0,657.0,Salaried,Graduate,Rural,No,0,1
+2024-12-17,,19507.0,154683.0,605.0,Salaried,Graduate,Rural,No,0,0
+2024-04-25,19399.0,17479.0,28881.0,,Self-employed,Graduate,Urban,No,1,1
+2024-04-19,11842.0,15237.0,42046.0,355.0,Unemployed,Graduate,Semiurban,Yes,1,0
+2025-07-29,43473.0,54462.0,87391.0,443.0,,Graduate,Urban,No,1,0
+2023-04-05,32550.0,16594.0,114755.0,590.0,Self-employed,Graduate,Urban,No,2,0
+2025-02-02,54321.0,16097.0,85471.0,374.0,Salaried,Graduate,Semiurban,No,0,0
+2023-08-09,62074.0,25266.0,172548.0,562.0,Salaried,Graduate,Urban,Yes,1,1
+2023-04-14,45526.0,8184.0,171421.0,364.0,Salaried,Graduate,Urban,No,0,0
+2024-07-30,64092.0,8948.0,104166.0,733.0,Self-employed,Graduate,Semiurban,No,0,1
+2025-12-04,47861.0,27100.0,144414.0,356.0,Business,Graduate,Urban,Yes,0,0
+2025-03-16,56474.0,22919.0,223603.0,350.0,Salaried,Not Graduate,Rural,No,3+,0
+2025-04-13,28636.0,29158.0,36709.0,651.0,Salaried,Not Graduate,Urban,Yes,1,1
+2025-02-24,38224.0,40533.0,41392.0,421.0,Salaried,Not Graduate,Semiurban,No,0,0
+2025-05-10,47015.0,14317.0,139043.0,493.0,Salaried,Graduate,Rural,No,2,0
+2024-07-15,66257.0,4204.0,125037.0,473.0,Self-employed,Graduate,Rural,No,3+,0
+2023-05-21,33977.0,14625.0,34928.0,419.0,Self-employed,Graduate,Urban,No,3+,0
+2025-07-08,56198.0,24755.0,130434.0,719.0,Self-employed,Graduate,Semiurban,Yes,1,0
+2024-05-08,36453.0,5947.0,117089.0,681.0,Salaried,Graduate,Rural,No,0,0
+2024-07-01,39551.0,21615.0,67727.0,431.0,Self-employed,Graduate,Rural,Yes,1,0
+2024-02-11,66585.0,3683.0,124657.0,678.0,Salaried,Graduate,Semiurban,No,2,1
+2023-07-19,14098.0,54462.0,49431.0,693.0,Salaried,Graduate,Urban,Yes,3+,0
+2025-10-11,20680.0,34051.0,50960.0,597.0,Unemployed,Graduate,Urban,Yes,2,0
+2025-05-05,18672.0,33174.0,65291.0,618.0,Business,Graduate,Semiurban,No,1,0
+2024-12-06,11690.0,26756.0,26051.0,815.0,Unemployed,Graduate,Rural,Yes,0,0
+2024-03-16,29055.0,29721.0,111848.0,550.0,Unemployed,Not Graduate,Rural,No,1,0
+2025-06-19,63716.0,30544.0,183664.0,512.0,,Graduate,Semiurban,No,0,0
+2024-08-20,36073.0,12478.0,42237.0,,Unemployed,Graduate,Urban,Yes,0,1
+2024-04-30,47041.0,19559.0,170867.0,760.0,Salaried,Graduate,Urban,Yes,1,0
+2024-05-08,76808.0,40533.0,181701.0,690.0,Salaried,Graduate,Semiurban,No,1,1
+2023-09-06,87573.0,10889.0,109750.0,341.0,Salaried,Graduate,Semiurban,No,3+,1
+2023-04-11,40618.0,24755.0,52341.0,553.0,Salaried,Graduate,Semiurban,Yes,2,0
+2024-08-30,88829.0,13506.0,266497.0,707.0,Salaried,Graduate,,No,3+,0
+2025-08-30,44386.0,12873.0,42237.0,423.0,Salaried,Graduate,Semiurban,No,2,0
+2023-03-11,26620.0,19453.0,45709.0,844.0,Self-employed,Graduate,Urban,Yes,2,1
+2025-07-28,30427.0,10889.0,37952.0,745.0,Business,Not Graduate,Semiurban,No,0,1
+2025-06-25,18689.0,6807.0,41330.0,766.0,Self-employed,Graduate,Urban,No,1,1
+2023-10-31,25888.0,13498.0,55036.0,,Salaried,Graduate,Semiurban,Yes,0,0
+2024-11-22,34651.0,18193.0,85588.0,619.0,Business,Graduate,Rural,No,0,0
+2023-06-30,65642.0,14324.0,111252.0,590.0,Salaried,Graduate,Rural,No,0,1
+2025-04-10,108708.0,10116.0,98113.0,645.0,Salaried,Graduate,Semiurban,No,,1
+2025-02-06,19728.0,14967.0,54568.0,768.0,Salaried,Graduate,Semiurban,Yes,2,1
+2024-01-24,52368.0,12743.0,104521.0,494.0,Salaried,Not Graduate,Semiurban,Yes,3+,1
+2023-03-16,23806.0,15840.0,68663.0,594.0,Salaried,Graduate,Urban,Yes,3+,1
+2025-11-28,54780.0,17426.0,62873.0,674.0,Business,Graduate,Rural,No,3+,0
+2024-05-03,39258.0,4533.0,33137.0,715.0,Business,Graduate,Urban,No,0,1
+2025-09-04,15414.0,43133.0,24578.0,724.0,Self-employed,Not Graduate,Urban,Yes,,0
+2025-01-12,70303.0,54096.0,158952.0,,Salaried,Not Graduate,Semiurban,No,2,0
+2025-05-02,30250.0,22010.0,62346.0,850.0,Business,Not Graduate,Semiurban,No,,1
+2025-04-12,31456.0,15237.0,106729.0,305.0,Self-employed,Graduate,Rural,Yes,0,0
+2023-08-02,23427.0,19855.0,47067.0,571.0,Salaried,Graduate,Semiurban,Yes,0,1
+2024-02-03,29441.0,18067.0,73526.0,635.0,Self-employed,Graduate,Urban,Yes,3+,1
+2024-05-26,53388.0,20626.0,144108.0,333.0,Self-employed,Not Graduate,Urban,No,0,0
+2024-06-29,38022.0,9176.0,,548.0,Salaried,Graduate,Semiurban,Yes,0,0
+2023-02-17,50552.0,17426.0,,628.0,Salaried,Graduate,Rural,No,1,1
+2024-08-21,51486.0,27610.0,98002.0,634.0,Self-employed,Graduate,Urban,No,0,0
+2023-06-18,87235.0,24276.0,187389.0,365.0,Salaried,Graduate,Urban,No,0,1
+2025-03-24,34943.0,14179.0,39168.0,452.0,Salaried,Graduate,Semiurban,Yes,3+,0
+2025-01-17,,4437.0,61893.0,434.0,Salaried,Graduate,Urban,No,3+,0
+2025-10-07,75885.0,3683.0,289554.0,652.0,Unemployed,Graduate,Rural,Yes,3+,0
+2025-03-26,35161.0,14574.0,30634.0,481.0,Salaried,Not Graduate,Rural,Yes,,0
+2024-02-06,77888.0,13488.0,212198.0,614.0,Salaried,Graduate,Rural,Yes,0,1
+2025-11-25,52097.0,43133.0,169018.0,702.0,Salaried,Not Graduate,Rural,No,0,1
+2024-03-25,,13498.0,67184.0,739.0,,Graduate,Urban,No,1,0
+2023-12-23,51115.0,49796.0,169711.0,401.0,Self-employed,Not Graduate,Semiurban,Yes,0,1
+2025-09-18,123384.0,19646.0,348379.0,,Unemployed,Graduate,Rural,Yes,2,0
+2024-02-10,132235.0,21615.0,498965.0,391.0,Salaried,Not Graduate,Semiurban,No,3+,0
+2023-03-25,43834.0,13869.0,172672.0,312.0,Salaried,Graduate,Semiurban,No,1,0
+2024-05-29,46079.0,20411.0,,324.0,Self-employed,Graduate,Semiurban,Yes,0,0
+2025-05-21,76262.0,17231.0,169591.0,410.0,Salaried,Graduate,Rural,Yes,0,0
+2023-07-27,26500.0,17231.0,67585.0,781.0,Business,Graduate,Urban,No,0,1
+2024-05-21,50675.0,23048.0,64336.0,414.0,Business,Graduate,Rural,No,0,0
+2023-05-23,41597.0,15237.0,78041.0,682.0,Salaried,Graduate,Urban,Yes,1,0
+2025-01-21,50144.0,19967.0,198594.0,530.0,,Not Graduate,Rural,No,0,1
+2024-06-04,26679.0,20448.0,22729.0,322.0,,Graduate,Urban,No,1,0
+2023-12-28,17601.0,38686.0,39567.0,544.0,Salaried,Graduate,Urban,Yes,2,1
+2023-09-06,13492.0,12908.0,47175.0,315.0,Self-employed,Graduate,Rural,No,0,0
+2024-09-10,22821.0,21375.0,41910.0,562.0,Salaried,Not Graduate,Rural,No,0,0
+2025-01-03,32785.0,12218.0,76565.0,607.0,Business,Not Graduate,Urban,Yes,0,0
+2025-10-26,35909.0,20626.0,141113.0,587.0,,Graduate,Semiurban,Yes,0,0
+2024-04-23,122452.0,13498.0,284040.0,455.0,Salaried,Not Graduate,Semiurban,Yes,1,0
+2023-06-25,77520.0,17266.0,94493.0,722.0,Self-employed,Graduate,Rural,Yes,2,1
+2025-06-30,24856.0,17266.0,23999.0,628.0,Salaried,Not Graduate,Rural,No,3+,0
+2024-11-20,51085.0,10883.0,195417.0,440.0,Salaried,Not Graduate,Semiurban,No,1,0
+2025-02-05,33729.0,8112.0,55673.0,539.0,Self-employed,Graduate,Urban,No,0,1
+2023-04-17,36084.0,13198.0,87071.0,359.0,Salaried,Graduate,Rural,No,0,0
+2023-12-09,46720.0,39773.0,50936.0,808.0,Salaried,Graduate,Urban,Yes,0,1
+2025-04-20,59311.0,46341.0,127857.0,714.0,Salaried,Graduate,Urban,No,0,1
+2025-06-30,35011.0,46341.0,132213.0,458.0,Salaried,Not Graduate,Rural,Yes,3+,0
+2024-04-21,75744.0,11617.0,182370.0,671.0,Salaried,Graduate,Rural,Yes,1,1
+2025-05-31,22515.0,36213.0,87980.0,674.0,Business,Graduate,Rural,Yes,0,0
+2025-07-10,42340.0,10951.0,68941.0,635.0,Unemployed,Not Graduate,Semiurban,No,0,0
+2024-02-29,176085.0,5650.0,425165.0,329.0,Salaried,Graduate,Semiurban,No,0,0
+2025-09-10,47700.0,39352.0,169359.0,784.0,Unemployed,Graduate,Semiurban,Yes,3+,0
+2023-11-12,92806.0,5506.0,207366.0,826.0,Self-employed,Graduate,Rural,No,0,1
+2023-09-20,44371.0,19855.0,75180.0,836.0,Self-employed,Graduate,Urban,No,0,1
+2025-01-17,58071.0,6389.0,,840.0,Self-employed,Graduate,Semiurban,Yes,,1
+2024-11-28,40895.0,25650.0,83738.0,811.0,Self-employed,Graduate,,No,2,1
+2023-06-03,38418.0,40533.0,95980.0,,Business,Graduate,Semiurban,No,1,1
+2025-06-30,27482.0,41404.0,107864.0,331.0,Self-employed,Graduate,Rural,Yes,1,0
+2023-08-07,53459.0,49106.0,74669.0,,Self-employed,Graduate,Urban,No,0,0
+2025-05-31,26414.0,24104.0,46607.0,435.0,Salaried,Graduate,Semiurban,No,0,0
+2023-01-09,60844.0,40541.0,54724.0,421.0,Salaried,Graduate,Semiurban,No,3+,0
+2025-05-22,76643.0,16997.0,,757.0,Self-employed,Graduate,Rural,Yes,0,1
+2025-05-11,51616.0,19559.0,74357.0,747.0,Salaried,Graduate,Semiurban,Yes,0,1
+2025-05-04,36046.0,14783.0,107277.0,587.0,Salaried,Not Graduate,Semiurban,No,1,0
+2024-12-29,54159.0,15149.0,74752.0,705.0,Salaried,Graduate,Semiurban,Yes,0,0
+2024-05-31,,24215.0,105369.0,371.0,Salaried,Graduate,Urban,Yes,0,1
+2025-02-11,70583.0,20162.0,115976.0,422.0,Self-employed,Not Graduate,Urban,Yes,2,1
+2023-10-31,15409.0,19419.0,29843.0,774.0,Self-employed,Graduate,Rural,No,1,1
+2025-05-04,35081.0,7160.0,67228.0,548.0,Salaried,Graduate,Urban,Yes,0,0
+2024-08-31,14116.0,29020.0,43669.0,601.0,Salaried,Graduate,Semiurban,No,0,1
+2024-05-17,18541.0,12692.0,42511.0,555.0,Salaried,Graduate,Urban,Yes,2,0
+2024-07-07,,14967.0,174749.0,411.0,Salaried,Graduate,Rural,Yes,,0
+2024-09-14,69034.0,28359.0,243579.0,755.0,Self-employed,Not Graduate,Rural,Yes,0,0
+2023-02-10,28404.0,8019.0,74709.0,717.0,Self-employed,Not Graduate,Semiurban,No,1,0
+2023-06-03,18465.0,22770.0,27407.0,676.0,Self-employed,Graduate,Rural,Yes,1,0
+2023-09-26,8263.0,44808.0,30410.0,494.0,Self-employed,Graduate,Urban,Yes,3+,0
+2023-05-06,31291.0,25469.0,59343.0,654.0,Unemployed,Graduate,Semiurban,No,0,0
+2024-04-26,159728.0,37077.0,147706.0,825.0,,Graduate,Rural,No,0,0
+2025-01-01,53594.0,19453.0,127700.0,658.0,Self-employed,Graduate,Semiurban,Yes,1,0
+2024-12-17,31015.0,41035.0,37113.0,572.0,Salaried,,Urban,Yes,1,1
+2024-05-30,54491.0,17666.0,,449.0,Salaried,Not Graduate,Urban,No,0,1
+2025-07-25,17881.0,27780.0,,588.0,Unemployed,Graduate,Semiurban,Yes,1,0
+2024-09-10,35828.0,38933.0,43653.0,504.0,Salaried,Graduate,Rural,Yes,0,0
+2023-03-28,44565.0,8112.0,150729.0,636.0,Salaried,Graduate,Rural,Yes,2,1
+2025-04-17,40241.0,20259.0,152839.0,325.0,Unemployed,Graduate,Urban,No,2,0
+2024-09-21,65182.0,7138.0,178658.0,,Self-employed,Not Graduate,Urban,Yes,0,0
+2024-11-26,50999.0,11431.0,156728.0,733.0,Salaried,Graduate,Semiurban,Yes,3+,0
+2024-09-11,60936.0,31174.0,187895.0,509.0,Salaried,Graduate,Urban,Yes,3+,1
+2024-08-29,28894.0,36133.0,114911.0,538.0,Salaried,,Rural,No,0,1
+2023-04-10,69134.0,5288.0,130865.0,599.0,Self-employed,Not Graduate,Urban,No,0,1
+2024-09-04,103354.0,15283.0,136545.0,541.0,Salaried,Graduate,Rural,No,1,0
+2025-05-20,24746.0,11734.0,60908.0,718.0,Unemployed,Graduate,Rural,Yes,,1
+2023-11-29,25894.0,11191.0,64901.0,435.0,Unemployed,Not Graduate,Semiurban,Yes,0,0
+2024-10-22,87964.0,16997.0,120451.0,717.0,Self-employed,Not Graduate,Semiurban,Yes,0,0
+2023-02-03,37978.0,29155.0,104893.0,415.0,Self-employed,Graduate,Urban,No,3+,0
+2024-01-16,91318.0,19453.0,77182.0,504.0,,Not Graduate,Semiurban,No,0,1
+2024-04-23,33077.0,10516.0,124652.0,623.0,Salaried,Graduate,Urban,Yes,2,1
+2025-12-12,93927.0,24104.0,154664.0,788.0,Business,Graduate,Urban,No,0,1
+2023-08-23,45357.0,7363.0,42027.0,428.0,Salaried,Not Graduate,Urban,No,0,0
+2023-10-30,48631.0,10116.0,55750.0,623.0,Salaried,Graduate,Urban,No,3+,0
+2024-03-23,99767.0,29529.0,156514.0,335.0,Salaried,,Semiurban,Yes,0,0
+2025-12-22,34580.0,12218.0,57973.0,341.0,Salaried,Not Graduate,Semiurban,No,0,0
+2025-07-23,25144.0,19894.0,22755.0,722.0,Salaried,Not Graduate,Rural,Yes,0,0
+2023-02-07,32968.0,16081.0,55846.0,696.0,Self-employed,Not Graduate,Rural,Yes,2,0
+2023-09-14,54111.0,7541.0,76698.0,507.0,Business,Graduate,Urban,Yes,0,0
+2025-06-18,17833.0,16232.0,35873.0,643.0,Self-employed,Not Graduate,Semiurban,No,0,0
+2023-03-05,59911.0,20297.0,121771.0,509.0,Business,Graduate,Semiurban,No,0,0
+2025-07-25,31372.0,23426.0,59131.0,452.0,,Graduate,Rural,Yes,0,0
+2023-11-05,79324.0,4437.0,146698.0,,Business,Graduate,Semiurban,Yes,,1
+2025-10-01,11307.0,25266.0,12292.0,,Self-employed,Not Graduate,Urban,No,1,0
+2023-11-18,27375.0,11224.0,24108.0,749.0,Salaried,Not Graduate,Rural,No,0,0
+2024-04-20,16688.0,4437.0,24144.0,526.0,Unemployed,Not Graduate,Urban,Yes,0,0
+2024-12-25,26784.0,8019.0,,,Salaried,Graduate,Semiurban,Yes,1,1
+2023-05-19,48350.0,25593.0,191978.0,595.0,Salaried,Graduate,Urban,Yes,2,0
+2024-09-01,38232.0,10626.0,144184.0,717.0,Salaried,Graduate,Rural,Yes,0,0
+2024-07-06,36704.0,20459.0,88585.0,450.0,Salaried,Graduate,Semiurban,No,0,0
+2025-05-08,38656.0,19453.0,96711.0,817.0,Salaried,Graduate,Rural,Yes,0,1
+2025-12-26,47187.0,22672.0,85251.0,555.0,Self-employed,Graduate,Semiurban,No,3+,1
+2024-12-28,24229.0,12478.0,79389.0,664.0,Business,Not Graduate,Urban,No,0,0
+2024-03-24,62241.0,19453.0,202110.0,827.0,Salaried,Graduate,Semiurban,No,0,1
+2024-03-20,60747.0,17479.0,212716.0,537.0,Self-employed,Not Graduate,Rural,No,0,0
+2024-04-02,52144.0,19026.0,191140.0,,,Graduate,Urban,Yes,0,0
+2025-06-10,57302.0,29158.0,,,Business,Graduate,Rural,Yes,0,1
+2023-12-18,49664.0,11224.0,161607.0,303.0,Salaried,Graduate,Semiurban,No,0,0
+2023-07-02,129222.0,9359.0,436832.0,552.0,Salaried,Graduate,Urban,No,1,0
+2024-01-02,40219.0,3324.0,71874.0,839.0,Self-employed,Graduate,Semiurban,No,1,1
+2023-01-25,35636.0,8948.0,134475.0,528.0,Self-employed,Graduate,Urban,Yes,1,1
+2023-04-27,27877.0,10564.0,30717.0,676.0,,Graduate,Semiurban,No,2,0
+2023-04-09,23915.0,22202.0,95221.0,589.0,Self-employed,Graduate,Urban,Yes,0,1
+2025-04-24,21280.0,24215.0,69464.0,418.0,Business,Graduate,Urban,Yes,3+,0
+2025-03-01,25878.0,20219.0,28426.0,,Salaried,Graduate,Urban,No,2,1
+2025-02-01,40584.0,8948.0,117691.0,588.0,Salaried,Graduate,Rural,Yes,2,0
+2024-05-20,50709.0,12218.0,46113.0,357.0,Salaried,Graduate,Urban,Yes,2,1
+2025-02-24,43396.0,16101.0,141671.0,528.0,Salaried,Graduate,Rural,Yes,0,0
+2023-06-26,27694.0,15901.0,92983.0,528.0,Salaried,Graduate,Urban,Yes,0,0
+2025-09-13,69224.0,33174.0,188823.0,760.0,Self-employed,Graduate,Rural,No,0,0
+2024-07-02,63366.0,19890.0,224439.0,368.0,Salaried,Graduate,Rural,No,0,0
+2025-10-24,38646.0,13030.0,43022.0,764.0,Self-employed,Not Graduate,Urban,No,1,1
+2023-06-16,,17479.0,49585.0,526.0,Self-employed,Graduate,Rural,Yes,0,0
+2024-06-28,57047.0,27780.0,121246.0,658.0,Self-employed,Graduate,Semiurban,No,0,0
+2025-02-01,46788.0,15840.0,43787.0,606.0,Self-employed,Graduate,Urban,No,3+,1
+2024-06-26,19025.0,34454.0,42507.0,465.0,Salaried,Graduate,Rural,Yes,2,0
+2024-05-03,40644.0,20997.0,67009.0,812.0,Salaried,Graduate,Rural,No,1,1
+2023-07-02,48733.0,27635.0,100232.0,423.0,Self-employed,Not Graduate,Semiurban,No,0,0
+2024-02-22,25724.0,18165.0,55572.0,319.0,Self-employed,Graduate,Rural,No,1,0
+2023-09-19,46836.0,20307.0,169271.0,713.0,Salaried,Graduate,Rural,No,3+,1
+2023-11-27,,12878.0,31562.0,642.0,Salaried,Graduate,Rural,No,1,0
+2025-01-18,87983.0,36133.0,322016.0,790.0,Self-employed,Graduate,Semiurban,No,1,1
+2024-11-21,83815.0,14437.0,181301.0,552.0,Self-employed,Graduate,Semiurban,No,1,0
+2024-10-26,36721.0,6228.0,67897.0,309.0,Salaried,Graduate,,No,0,0
+2024-02-01,51529.0,22158.0,124084.0,311.0,Salaried,Graduate,Semiurban,Yes,2,0
+2025-11-16,11210.0,23426.0,23953.0,538.0,Business,Not Graduate,Semiurban,No,3+,1
+2023-04-06,22337.0,11734.0,36266.0,437.0,Salaried,Graduate,Rural,No,0,0
+2024-01-11,35897.0,11545.0,86461.0,808.0,Business,Not Graduate,Semiurban,Yes,0,1
+2023-05-10,23396.0,20219.0,30082.0,365.0,Salaried,Graduate,Urban,No,0,1
+2024-01-07,62500.0,35108.0,120386.0,785.0,Self-employed,Not Graduate,Semiurban,No,0,1
+2025-11-19,126565.0,5947.0,330402.0,419.0,Salaried,Graduate,,No,3+,0
+2024-02-06,22090.0,20881.0,,365.0,Salaried,Graduate,,No,2,0
+2025-09-21,26619.0,10951.0,91477.0,451.0,Unemployed,Not Graduate,Rural,Yes,0,0
+2024-06-26,48026.0,14732.0,77875.0,379.0,Salaried,Graduate,Urban,No,0,0
+2025-02-05,102346.0,14353.0,399484.0,521.0,Unemployed,Not Graduate,Urban,No,0,0
+2024-05-15,21541.0,11044.0,71325.0,482.0,Salaried,Not Graduate,Urban,Yes,0,1
+2023-10-19,48386.0,11231.0,188526.0,591.0,Business,Graduate,Rural,No,1,1
+2025-04-16,114888.0,29155.0,400044.0,595.0,Unemployed,Graduate,Semiurban,Yes,2,0
+2025-11-27,17010.0,6576.0,,300.0,Self-employed,Graduate,Rural,Yes,1,0
+2023-10-16,20856.0,22770.0,51820.0,368.0,Salaried,Not Graduate,Semiurban,No,0,0
+2025-05-02,33424.0,65872.0,44920.0,389.0,Self-employed,Not Graduate,,No,2,0
+2023-10-13,31687.0,12189.0,108317.0,407.0,Self-employed,Graduate,Semiurban,No,2,0
+2025-02-23,65968.0,16187.0,176090.0,351.0,Unemployed,Graduate,Rural,Yes,0,0
+2025-05-13,48190.0,8948.0,79178.0,473.0,Salaried,Graduate,Urban,No,1,0
+2024-05-07,15895.0,13576.0,59999.0,,Salaried,Graduate,Rural,Yes,1,0
+2025-03-17,56021.0,14437.0,65466.0,470.0,Salaried,Graduate,Rural,No,2,0
+2023-10-26,30710.0,7363.0,79980.0,481.0,Self-employed,Not Graduate,Urban,No,0,0
+2023-03-28,85046.0,19188.0,264266.0,558.0,Unemployed,Graduate,Urban,No,0,1
+2023-04-16,29876.0,25266.0,29527.0,602.0,Salaried,Not Graduate,Semiurban,Yes,1,0
+2024-05-04,29729.0,19646.0,80659.0,482.0,,Graduate,Semiurban,No,0,1
+2025-09-15,56819.0,24104.0,193803.0,422.0,Unemployed,Graduate,Rural,Yes,0,0
+2023-05-20,64190.0,4548.0,65223.0,525.0,Salaried,Graduate,Rural,No,2,1
+2024-05-14,53985.0,28277.0,131679.0,313.0,Salaried,Not Graduate,Semiurban,Yes,0,0
+2025-02-09,16696.0,14391.0,27171.0,571.0,Self-employed,Graduate,Semiurban,No,1,1
+2023-08-10,56722.0,5768.0,165705.0,818.0,Self-employed,Graduate,Semiurban,Yes,3+,0
+2025-03-01,23888.0,5768.0,28182.0,519.0,Salaried,Graduate,Rural,No,1,1
+2023-12-02,48021.0,9419.0,182411.0,359.0,Business,Not Graduate,Urban,No,1,0
+2025-06-04,19282.0,27635.0,70633.0,689.0,Self-employed,Graduate,Urban,Yes,1,1
+2024-09-26,53932.0,6389.0,75242.0,369.0,Unemployed,Graduate,Rural,No,0,0
+2024-08-21,27075.0,6807.0,49668.0,406.0,Business,Not Graduate,Rural,Yes,0,1
+2023-07-13,20838.0,10564.0,55855.0,380.0,Business,Not Graduate,Semiurban,No,2,0
+2024-05-22,62480.0,14179.0,193551.0,786.0,Self-employed,Graduate,Urban,Yes,0,0
+2025-07-26,48190.0,22010.0,106813.0,840.0,Salaried,Graduate,Urban,Yes,0,1
+2023-01-22,30101.0,16717.0,39135.0,613.0,Self-employed,Graduate,Urban,Yes,0,0
+2025-04-10,,38933.0,106221.0,640.0,Salaried,Graduate,Semiurban,No,2,1
+2024-06-23,33112.0,64845.0,132423.0,655.0,,Graduate,Rural,No,0,0
+2025-02-26,42944.0,38686.0,96930.0,636.0,Salaried,Graduate,Semiurban,No,2,0
+2024-12-27,48918.0,7363.0,175718.0,599.0,,Graduate,Rural,Yes,0,0
+2024-04-18,30007.0,20626.0,70325.0,843.0,Salaried,Graduate,Urban,No,1,1
+2023-12-04,54673.0,20411.0,205108.0,703.0,Salaried,Graduate,Rural,Yes,0,1
+2024-11-17,31464.0,34454.0,34007.0,348.0,Salaried,Graduate,Rural,Yes,0,1
+2023-06-03,33644.0,29529.0,39191.0,515.0,Self-employed,Graduate,Semiurban,Yes,1,0
+2024-10-01,89273.0,40541.0,336990.0,836.0,,Graduate,Semiurban,Yes,2,1
+2023-04-14,23806.0,25650.0,91224.0,522.0,Salaried,Not Graduate,Semiurban,No,0,0
+2024-12-12,11192.0,29529.0,20225.0,412.0,Business,Graduate,Semiurban,No,0,0
+2024-11-19,102336.0,8783.0,198176.0,,Business,Graduate,Urban,No,0,0
+2023-04-03,171464.0,14179.0,385424.0,,Salaried,Graduate,Urban,No,0,1
+2025-04-09,33762.0,20317.0,71971.0,609.0,Self-employed,Graduate,Urban,No,1,0
+2024-03-31,14541.0,7720.0,20476.0,531.0,Salaried,Graduate,Semiurban,Yes,0,0
+2025-05-11,35569.0,17426.0,130709.0,368.0,Salaried,Graduate,Semiurban,Yes,1,0
+2023-02-15,36047.0,15901.0,58057.0,511.0,Self-employed,Not Graduate,Semiurban,No,0,0
+2023-07-16,38008.0,35108.0,116186.0,541.0,Salaried,,Semiurban,Yes,1,0
+2024-06-24,22871.0,22770.0,23212.0,813.0,Business,Graduate,Semiurban,Yes,0,1
+2023-07-26,58033.0,16101.0,53623.0,469.0,Unemployed,Graduate,Semiurban,No,1,0
+2023-12-28,56302.0,3082.0,162822.0,382.0,Business,Graduate,Rural,Yes,0,1
+2024-12-24,18547.0,13246.0,34958.0,535.0,Self-employed,Not Graduate,Rural,No,3+,0
+2023-06-08,61979.0,22202.0,179582.0,849.0,Self-employed,Graduate,Urban,No,1,1
+2025-01-12,130480.0,62166.0,,565.0,Unemployed,Not Graduate,Rural,No,2,0
+2023-04-24,46378.0,22865.0,178069.0,508.0,Salaried,Not Graduate,Semiurban,No,0,0
+2023-07-11,35048.0,19507.0,111987.0,667.0,Salaried,Graduate,Semiurban,Yes,0,1
+2024-10-05,39023.0,19646.0,140641.0,657.0,Self-employed,Graduate,Rural,Yes,0,1
+2025-05-18,59183.0,26304.0,73192.0,464.0,Salaried,Graduate,Urban,No,,0
+2023-07-06,16287.0,4231.0,29716.0,833.0,Salaried,Not Graduate,Rural,No,1,0
+2023-11-25,46185.0,5310.0,91386.0,626.0,Salaried,Graduate,Urban,Yes,2,1
+2025-10-10,34038.0,25469.0,,331.0,Self-employed,Graduate,,No,1,1
+2025-12-19,116577.0,13435.0,204007.0,524.0,Salaried,Not Graduate,Rural,No,1,0
+2024-09-28,38338.0,11231.0,38109.0,808.0,,Not Graduate,Rural,Yes,0,1
+2024-05-04,105592.0,36133.0,209116.0,516.0,Salaried,Graduate,Semiurban,No,0,0
+2024-01-15,22993.0,16920.0,37124.0,612.0,Salaried,Graduate,Semiurban,No,2,0
+2024-11-01,58279.0,8298.0,118595.0,637.0,Business,Graduate,Rural,No,0,1
+2024-10-09,50295.0,10564.0,71935.0,688.0,Salaried,Graduate,Urban,No,0,0
+2023-11-19,26161.0,49881.0,42854.0,780.0,Self-employed,Not Graduate,Rural,No,3+,1
+2023-01-25,46517.0,33331.0,130538.0,382.0,Business,Graduate,Urban,No,3+,0
+2023-06-15,82198.0,7003.0,167856.0,584.0,,Graduate,Rural,Yes,1,0
+2025-11-15,35310.0,4533.0,67274.0,593.0,Business,Not Graduate,Urban,No,0,0
+2024-04-02,16638.0,20162.0,41736.0,383.0,Self-employed,Graduate,Rural,No,2,1
+2024-06-12,41787.0,8414.0,136642.0,671.0,Self-employed,Graduate,Semiurban,No,0,0
+2024-05-26,25685.0,47629.0,51688.0,365.0,Salaried,Graduate,Semiurban,No,0,0
+2025-05-07,34951.0,18067.0,93671.0,551.0,Salaried,Graduate,Rural,Yes,0,0
+2023-03-13,40341.0,13030.0,157001.0,481.0,Unemployed,Not Graduate,Urban,Yes,3+,0
+2023-04-01,16513.0,15237.0,40793.0,385.0,Business,Graduate,Rural,Yes,3+,0
+2023-10-30,17351.0,15945.0,64396.0,753.0,Unemployed,Graduate,Semiurban,No,1,0
+2024-06-16,55003.0,25650.0,183696.0,434.0,Unemployed,Graduate,Semiurban,No,0,0
+2025-01-04,31650.0,24276.0,31267.0,440.0,Salaried,Not Graduate,Semiurban,Yes,1,0
+2024-06-21,10295.0,14625.0,22372.0,770.0,Business,Graduate,Rural,No,0,1
+2024-04-28,64969.0,54291.0,197156.0,783.0,Salaried,Not Graduate,Rural,Yes,3+,1
+2025-10-23,49011.0,62166.0,193960.0,,Business,Not Graduate,Rural,Yes,0,0
+2023-06-26,28492.0,4922.0,64586.0,453.0,Salaried,Graduate,Semiurban,No,0,0
+2024-09-18,20450.0,57389.0,22432.0,690.0,Salaried,Not Graduate,Rural,Yes,2,1
+2024-08-16,66816.0,35854.0,173617.0,728.0,Business,Graduate,Urban,No,1,1
+2024-06-02,51131.0,25593.0,61613.0,850.0,Business,Graduate,Semiurban,No,2,0
+2025-06-03,,8783.0,501372.0,605.0,Self-employed,Graduate,Semiurban,Yes,0,1
+2023-10-20,53162.0,26304.0,128895.0,304.0,Salaried,Not Graduate,Semiurban,Yes,2,1
+2025-11-10,52221.0,15901.0,162667.0,781.0,Salaried,Not Graduate,Rural,Yes,0,1
+2023-12-30,38491.0,18810.0,137873.0,388.0,Unemployed,Not Graduate,Semiurban,Yes,0,0
+2024-08-19,,10973.0,185971.0,366.0,Salaried,Not Graduate,Rural,No,1,0
+2024-07-24,59504.0,13488.0,164219.0,671.0,Salaried,Graduate,Semiurban,No,0,1
+2025-07-19,83990.0,14625.0,269996.0,,Self-employed,Not Graduate,Semiurban,No,1,0
+2024-04-25,31675.0,12756.0,110731.0,333.0,Salaried,Not Graduate,,No,0,0
+2023-11-08,33207.0,22865.0,118913.0,393.0,Self-employed,Graduate,Urban,No,0,0
+2023-01-24,32419.0,11044.0,29714.0,624.0,Salaried,Graduate,Rural,No,2,1
+2024-02-03,65182.0,11896.0,168157.0,440.0,Business,Graduate,Semiurban,No,0,0
+2025-06-23,96192.0,34192.0,143524.0,676.0,Unemployed,Not Graduate,Rural,No,1,1
+2023-01-11,32782.0,16187.0,116478.0,526.0,Unemployed,Graduate,Semiurban,No,2,0
+2025-09-08,33402.0,19871.0,96026.0,624.0,Self-employed,Graduate,Urban,Yes,0,1
+2024-08-17,50148.0,13576.0,107553.0,561.0,Salaried,Graduate,Rural,Yes,2,1
+2023-06-03,,52907.0,51672.0,501.0,Self-employed,Graduate,Semiurban,No,0,1
+2023-11-27,71227.0,21375.0,134254.0,488.0,Business,Graduate,Semiurban,Yes,,1
+2024-08-29,12228.0,18718.0,37321.0,684.0,Self-employed,Graduate,Rural,Yes,0,0
+2023-12-12,26777.0,8562.0,38932.0,583.0,Self-employed,Not Graduate,Urban,Yes,2,0
+2023-04-29,27438.0,10626.0,30167.0,627.0,Business,Graduate,Semiurban,Yes,1,1
+2024-12-30,11776.0,18165.0,42885.0,618.0,Self-employed,Not Graduate,Urban,No,1,1
+2025-01-06,24835.0,20997.0,80601.0,414.0,Business,Graduate,Semiurban,No,3+,0
+2023-05-11,25506.0,26443.0,,803.0,Salaried,Not Graduate,Urban,Yes,0,1
+2023-11-04,37775.0,13576.0,65555.0,610.0,Self-employed,Graduate,,No,3+,0
+2023-09-25,77818.0,16081.0,304317.0,695.0,Self-employed,Graduate,Semiurban,No,2,1
+2024-12-23,36872.0,16548.0,113057.0,785.0,Salaried,Graduate,Urban,No,3+,1
+2025-03-10,23934.0,29020.0,,809.0,Business,Graduate,Semiurban,No,3+,0
+2025-03-07,40891.0,18165.0,,667.0,Self-employed,Graduate,Semiurban,Yes,3+,0
+2025-10-24,75135.0,12478.0,132027.0,733.0,Salaried,Not Graduate,Urban,Yes,0,0
+2025-04-21,24667.0,65872.0,22853.0,559.0,Business,Graduate,Semiurban,No,2,0
+2023-12-18,25570.0,7084.0,80063.0,706.0,Self-employed,Graduate,Urban,No,2,1
+2023-04-28,57366.0,8414.0,53819.0,477.0,Business,Graduate,Semiurban,No,1,0
+2024-11-04,37353.0,26756.0,30463.0,692.0,Salaried,Graduate,Urban,No,0,1
+2025-09-30,60241.0,29721.0,188818.0,347.0,Business,Graduate,Urban,No,3+,0
+2025-12-03,41877.0,18149.0,160657.0,803.0,Salaried,Graduate,Semiurban,Yes,0,1
+2023-09-10,62064.0,26835.0,199896.0,434.0,Self-employed,Graduate,Rural,No,1,0
+2023-09-16,23878.0,15149.0,55140.0,661.0,Salaried,Not Graduate,Rural,Yes,1,1
+2023-02-10,41913.0,47629.0,98720.0,306.0,Self-employed,Graduate,Semiurban,Yes,0,0
+2023-06-04,37576.0,16717.0,82503.0,385.0,Self-employed,Graduate,Urban,Yes,2,0
+2024-08-30,21618.0,38933.0,39752.0,843.0,Self-employed,Graduate,Semiurban,No,0,1
+2024-08-21,17856.0,29529.0,44095.0,759.0,Self-employed,Graduate,Rural,Yes,2,0
+2024-02-11,61523.0,15225.0,,422.0,Business,Graduate,Rural,No,2,0
+2023-12-06,34786.0,15149.0,,372.0,Self-employed,Not Graduate,Semiurban,No,0,0
+2025-06-27,24047.0,52066.0,88348.0,748.0,Salaried,Graduate,Urban,No,2,1
+2024-05-18,40019.0,14035.0,159437.0,845.0,,Graduate,Rural,Yes,0,0
+2025-06-04,78465.0,3134.0,82543.0,392.0,Self-employed,Not Graduate,Semiurban,No,2,0
+2025-11-20,12035.0,10110.0,24443.0,665.0,Unemployed,Graduate,Urban,Yes,3+,1
+2023-12-14,18524.0,18810.0,25531.0,456.0,Unemployed,Not Graduate,Urban,No,0,0
+2023-08-10,25398.0,20881.0,,710.0,Unemployed,Graduate,Rural,No,2,1
+2025-11-09,94245.0,16232.0,,530.0,Business,Graduate,Urban,Yes,1,1
+2024-11-26,49287.0,49106.0,66957.0,369.0,Self-employed,Not Graduate,Semiurban,Yes,1,0
+2023-11-15,64346.0,65872.0,208806.0,478.0,Salaried,Not Graduate,Urban,Yes,2,0
+2024-11-11,22537.0,16996.0,53821.0,596.0,Self-employed,Not Graduate,Rural,No,1,0
+2024-07-17,22794.0,26835.0,,739.0,Business,Graduate,Semiurban,No,1,0
+2025-09-18,53976.0,35395.0,48810.0,311.0,Self-employed,Not Graduate,Semiurban,Yes,0,0
+2023-10-08,43567.0,7517.0,44191.0,827.0,Business,Graduate,Semiurban,No,0,1
+2025-12-21,57057.0,22828.0,119276.0,,Salaried,Graduate,Semiurban,Yes,,0
+2025-10-21,38055.0,21235.0,40220.0,782.0,Salaried,Graduate,Semiurban,No,0,0
+2023-07-17,49167.0,10642.0,80670.0,812.0,Self-employed,Graduate,Semiurban,Yes,1,1
+2023-06-30,46026.0,22202.0,182046.0,384.0,,Graduate,Rural,Yes,0,1
+2024-08-06,64717.0,4548.0,95048.0,351.0,Salaried,Graduate,Semiurban,No,2,0
+2023-02-19,65766.0,11191.0,94307.0,727.0,Salaried,Not Graduate,Rural,Yes,1,1
+2023-11-24,,29867.0,45626.0,403.0,Business,Not Graduate,Urban,Yes,0,0
+2024-04-21,12259.0,19805.0,29343.0,381.0,Self-employed,Not Graduate,Urban,No,0,0
+2025-11-27,73201.0,12908.0,194525.0,558.0,Salaried,Graduate,Rural,Yes,0,0
+2025-12-22,81085.0,5650.0,162620.0,803.0,Salaried,Not Graduate,Rural,No,3+,0
+2023-06-15,24068.0,10889.0,82930.0,738.0,Salaried,Graduate,Rural,Yes,1,1
+2025-09-03,15170.0,34192.0,18863.0,585.0,,Graduate,Semiurban,Yes,1,0
+2023-04-10,44555.0,31174.0,96723.0,408.0,Self-employed,Not Graduate,Urban,Yes,2,0
+2025-03-30,70401.0,19967.0,211713.0,485.0,Business,Graduate,Semiurban,No,0,0
+2025-07-14,113400.0,11734.0,405786.0,679.0,Salaried,Graduate,Rural,Yes,0,1
+2025-09-02,56048.0,19855.0,111122.0,386.0,Self-employed,Graduate,Rural,Yes,0,0
+2023-09-02,34391.0,43133.0,89994.0,588.0,Salaried,Graduate,Rural,No,0,1
+2025-09-05,25817.0,33494.0,26366.0,306.0,Salaried,Not Graduate,Urban,Yes,2,0
+2023-05-07,42459.0,30544.0,,479.0,Business,Graduate,Semiurban,Yes,3+,0
+2024-07-22,35789.0,11218.0,36549.0,436.0,Self-employed,Graduate,Semiurban,Yes,3+,0
+2024-05-29,24142.0,20626.0,75546.0,675.0,,Graduate,Semiurban,Yes,3+,0
+2023-12-12,130199.0,54096.0,224176.0,803.0,Salaried,Graduate,Urban,Yes,1,1
+2023-01-25,112628.0,14553.0,350947.0,380.0,Salaried,Not Graduate,Semiurban,No,0,0
+2025-04-25,78812.0,4672.0,79795.0,739.0,Salaried,Not Graduate,Urban,Yes,1,0
+2024-01-03,25426.0,14799.0,90520.0,661.0,Self-employed,Not Graduate,Urban,Yes,3+,0
+2024-12-25,67526.0,30544.0,234565.0,834.0,Unemployed,Not Graduate,Semiurban,No,2,0
+2024-03-25,59982.0,16092.0,65055.0,802.0,Salaried,Graduate,Urban,Yes,1,1
+2024-02-14,53820.0,12218.0,47147.0,355.0,Business,Not Graduate,Rural,No,2,0
+2025-08-28,83895.0,8319.0,82228.0,709.0,Business,Graduate,Urban,Yes,2,1
+2023-04-14,59841.0,5506.0,211335.0,626.0,Self-employed,Graduate,Rural,No,3+,1
+2025-03-17,63387.0,29155.0,98316.0,362.0,Salaried,Graduate,Semiurban,No,2,1
+2025-03-28,59892.0,11545.0,152993.0,441.0,Self-employed,Graduate,Rural,Yes,0,0
+2024-02-21,50891.0,6694.0,110127.0,810.0,Salaried,Not Graduate,Rural,No,0,0
+2023-10-15,15820.0,27780.0,52929.0,,Business,Graduate,Rural,Yes,1,1
+2023-01-06,44178.0,10642.0,104458.0,486.0,Self-employed,Not Graduate,Semiurban,No,0,1
+2025-10-22,31073.0,29404.0,74641.0,476.0,Unemployed,Graduate,Semiurban,Yes,3+,1
+2025-11-03,20870.0,7138.0,82752.0,761.0,Self-employed,Graduate,Semiurban,No,1,1
+2023-09-21,106404.0,27780.0,136241.0,456.0,Self-employed,Not Graduate,Semiurban,No,1,0
+2023-02-04,109201.0,52907.0,377645.0,387.0,Self-employed,Graduate,Urban,No,0,0
+2023-05-15,89105.0,8319.0,86040.0,616.0,Self-employed,Graduate,Urban,Yes,1,0
+2023-03-16,48551.0,6576.0,113050.0,,Unemployed,Graduate,Rural,No,1,1
+2025-06-29,88685.0,14799.0,322483.0,401.0,Salaried,Not Graduate,Semiurban,No,0,0
+2025-09-03,42473.0,7084.0,124390.0,440.0,Unemployed,Not Graduate,Semiurban,No,3+,1
+2023-06-17,47171.0,19967.0,141168.0,558.0,Business,Graduate,Urban,No,0,0
+2025-03-28,23123.0,3324.0,37982.0,410.0,Business,,Semiurban,Yes,0,0
+2023-07-16,52488.0,64845.0,112295.0,658.0,Self-employed,Graduate,Urban,No,0,0
+2024-02-07,43617.0,39773.0,86059.0,439.0,Business,Graduate,Rural,No,1,0
+2024-10-18,20610.0,19026.0,50878.0,370.0,Salaried,Graduate,Semiurban,Yes,2,0
+2025-02-27,41021.0,15149.0,93492.0,443.0,Business,Graduate,Urban,No,3+,0
+2025-08-15,40382.0,13198.0,74548.0,812.0,,Graduate,Semiurban,No,0,1
+2023-02-19,113398.0,12878.0,201569.0,815.0,Salaried,Graduate,Urban,Yes,3+,1
+2023-08-04,,22202.0,110584.0,578.0,Salaried,Graduate,Rural,Yes,,1
+2023-11-04,42459.0,14353.0,83566.0,,Salaried,Graduate,Rural,Yes,0,0
+2023-12-06,48380.0,34454.0,61917.0,751.0,Salaried,Graduate,Rural,Yes,0,1
+2025-12-28,43231.0,5947.0,155231.0,407.0,Business,Not Graduate,Rural,No,0,0
+2025-05-01,37737.0,15521.0,102901.0,660.0,Salaried,Graduate,Rural,No,,0
+2023-12-17,23264.0,5288.0,28571.0,674.0,Business,Not Graduate,Semiurban,No,0,1
+2025-11-30,38829.0,21235.0,117277.0,691.0,,Graduate,Semiurban,No,1,1
+2024-06-30,27991.0,9692.0,98319.0,420.0,Business,Graduate,Urban,Yes,2,0
+2024-07-02,21212.0,8975.0,33093.0,694.0,Business,,Semiurban,No,3+,1
+2024-04-19,55892.0,11866.0,71649.0,637.0,,Graduate,Rural,No,1,0
+2023-06-07,52323.0,15283.0,43301.0,782.0,Self-employed,Graduate,Urban,Yes,2,1
+2025-10-20,15793.0,64150.0,15022.0,396.0,Unemployed,Not Graduate,Rural,Yes,0,0
+2023-01-16,39440.0,30544.0,127754.0,638.0,Business,Not Graduate,Urban,No,3+,0
+2023-07-10,72958.0,27610.0,288840.0,757.0,Salaried,Graduate,Rural,No,0,1
+2023-09-09,75552.0,29529.0,71292.0,453.0,Self-employed,Graduate,Semiurban,No,0,0
+2023-11-02,74177.0,20219.0,236909.0,709.0,Business,Not Graduate,Urban,Yes,3+,0
+2023-05-25,43105.0,11386.0,44396.0,354.0,Salaried,Graduate,Semiurban,Yes,0,0
+2023-01-20,26509.0,19188.0,71437.0,695.0,Business,Graduate,Semiurban,Yes,0,1
+2025-01-12,23248.0,23645.0,74846.0,634.0,Salaried,Not Graduate,Urban,No,1,0
+2025-11-27,50998.0,13422.0,99418.0,406.0,Business,Graduate,Rural,No,0,0
+2023-05-14,51979.0,38933.0,43402.0,336.0,Salaried,Graduate,Urban,Yes,,0
+2023-11-21,85651.0,16717.0,231652.0,710.0,Salaried,Graduate,Urban,Yes,1,0
+2024-07-08,77264.0,21375.0,306891.0,432.0,Unemployed,Graduate,Urban,No,2,1
+2025-10-12,39233.0,26760.0,63729.0,574.0,Business,,Semiurban,No,2,0
+2025-01-30,21283.0,16850.0,29932.0,333.0,Business,Not Graduate,Semiurban,No,0,0
+2025-04-18,35401.0,5112.0,42360.0,830.0,Unemployed,Graduate,Urban,No,1,0
+2024-09-28,47547.0,9444.0,122520.0,602.0,Salaried,Not Graduate,Semiurban,No,2,1
+2024-04-01,37754.0,62183.0,102261.0,813.0,Salaried,Not Graduate,Rural,No,0,1
+2023-08-07,30704.0,10040.0,102406.0,388.0,Salaried,Not Graduate,Rural,No,0,0
+2025-08-04,48489.0,13198.0,155642.0,413.0,Self-employed,Graduate,Rural,No,0,0
+2025-05-30,,14595.0,116919.0,636.0,Salaried,Graduate,Semiurban,Yes,1,1
+2023-01-28,29869.0,13198.0,100912.0,633.0,Unemployed,Graduate,Rural,No,0,0
+2025-02-22,50076.0,12873.0,79684.0,735.0,Salaried,Graduate,Rural,No,2,1
+2023-04-03,33823.0,15945.0,,811.0,Salaried,Not Graduate,Rural,Yes,3+,1
+2025-03-20,48255.0,12878.0,84529.0,752.0,Salaried,Graduate,Urban,No,0,1
+2025-06-23,49034.0,11431.0,90973.0,377.0,Salaried,Not Graduate,Rural,Yes,1,0
+2023-05-24,22546.0,17300.0,85274.0,470.0,Salaried,Graduate,Rural,Yes,0,0
+2024-04-20,32381.0,11896.0,96562.0,803.0,Self-employed,Graduate,Semiurban,Yes,0,1
+2023-05-16,93039.0,26760.0,364591.0,602.0,,Graduate,Rural,Yes,2,1
+2024-09-13,22267.0,34772.0,47520.0,777.0,Self-employed,Not Graduate,Urban,No,0,0
+2025-10-12,13172.0,14371.0,33191.0,610.0,Business,Graduate,Urban,No,3+,0
+2023-03-30,,9504.0,35742.0,,Self-employed,Graduate,Semiurban,Yes,1,0
+2024-03-11,42874.0,54291.0,49019.0,560.0,Self-employed,Not Graduate,Semiurban,No,0,0
+2025-12-01,42916.0,22770.0,66839.0,,Salaried,Graduate,Semiurban,No,0,1
+2023-11-26,39550.0,5703.0,98418.0,660.0,Salaried,Graduate,Rural,No,0,0
+2023-05-25,82274.0,13030.0,83557.0,373.0,,Graduate,Rural,No,3+,0
+2024-06-18,9701.0,7363.0,36676.0,415.0,Unemployed,Graduate,Rural,No,2,0
+2024-07-10,52458.0,14035.0,62755.0,770.0,Self-employed,Graduate,Rural,No,0,1
+2024-12-26,99587.0,39504.0,142762.0,839.0,Salaried,Graduate,Semiurban,No,1,1
+2023-12-10,22691.0,16920.0,73724.0,714.0,Salaried,Graduate,Rural,No,1,1
+2025-11-12,34239.0,12149.0,38012.0,354.0,Business,Graduate,,Yes,2,0
+2024-07-24,27887.0,21093.0,102649.0,641.0,Self-employed,Graduate,Semiurban,No,0,1
+2023-11-10,25799.0,7003.0,80551.0,756.0,Self-employed,Graduate,Semiurban,Yes,0,1
+2025-11-17,35262.0,41404.0,35953.0,652.0,Business,Graduate,Rural,No,0,0
+2025-10-09,92514.0,12149.0,278829.0,627.0,Self-employed,Graduate,Rural,No,0,0
+2024-06-30,115909.0,17666.0,327004.0,557.0,Self-employed,Graduate,Rural,No,1,0
+2023-01-28,35075.0,8019.0,113065.0,434.0,Salaried,Graduate,Rural,No,0,1
+2024-10-15,120305.0,9143.0,415080.0,454.0,,Graduate,Urban,No,0,0
+2024-08-30,43026.0,24168.0,133326.0,710.0,Unemployed,Not Graduate,Urban,No,0,0
+2023-06-12,110695.0,13435.0,296194.0,338.0,Self-employed,Not Graduate,Semiurban,No,0,0
+2024-11-25,40082.0,14391.0,73426.0,346.0,Salaried,Graduate,Semiurban,No,3+,0
+2025-07-09,,2921.0,137456.0,518.0,Self-employed,Graduate,Urban,Yes,1,0
+2023-04-26,51586.0,18193.0,199241.0,,Salaried,Graduate,Semiurban,No,0,0
+2025-03-03,242406.0,23048.0,649665.0,662.0,Business,Not Graduate,Rural,No,1,0
+2023-06-03,67387.0,27780.0,197168.0,625.0,Salaried,Graduate,Rural,No,0,1
+2025-03-30,28595.0,13576.0,62875.0,594.0,Business,Graduate,Semiurban,No,3+,0
+2024-04-03,71894.0,21093.0,231469.0,361.0,Self-employed,Graduate,Semiurban,No,1,0
+2023-01-08,34579.0,15345.0,138058.0,482.0,Salaried,Graduate,Rural,Yes,1,0
+2025-11-24,32229.0,15149.0,42325.0,343.0,Salaried,Graduate,Rural,Yes,3+,0
+2023-07-01,69545.0,24215.0,100680.0,717.0,Business,Not Graduate,Semiurban,Yes,2,0
+2024-10-14,42920.0,7138.0,108425.0,713.0,Salaried,Not Graduate,Rural,No,2,0
+2023-07-18,49179.0,54462.0,115099.0,442.0,Salaried,Graduate,Semiurban,No,0,0
+2025-10-18,42518.0,12478.0,111781.0,461.0,,Graduate,Urban,No,0,1
+2025-03-19,50773.0,4672.0,48592.0,474.0,Salaried,Graduate,Semiurban,No,2,1
+2025-05-30,53302.0,14353.0,111598.0,790.0,Salaried,Graduate,Rural,Yes,1,1
+2024-04-18,14540.0,6807.0,38757.0,569.0,Salaried,Graduate,Rural,No,2,1
+2024-05-26,60877.0,19419.0,162701.0,719.0,Business,Graduate,Urban,No,2,0
+2024-11-25,24585.0,15237.0,71382.0,547.0,Salaried,Not Graduate,Semiurban,No,0,0
+2025-05-09,19086.0,24104.0,59256.0,684.0,Salaried,Not Graduate,Rural,No,0,0
+2025-07-16,40859.0,22879.0,116569.0,591.0,Salaried,Graduate,Rural,Yes,1,1
+2023-01-20,44187.0,57389.0,147089.0,453.0,Salaried,Graduate,Urban,No,0,0
+2024-12-27,28813.0,10516.0,80654.0,782.0,Salaried,Graduate,Urban,No,1,1
+2023-04-30,66640.0,22780.0,167934.0,690.0,Salaried,Graduate,Urban,No,2,1
+2023-11-12,20167.0,39773.0,55254.0,723.0,Salaried,Graduate,Semiurban,Yes,1,1
+2025-06-27,33731.0,22158.0,37908.0,,Salaried,Graduate,Semiurban,Yes,2,0
+2023-10-02,30587.0,14179.0,51206.0,437.0,Business,Graduate,Semiurban,Yes,1,0
+2025-05-22,41125.0,14020.0,102306.0,350.0,Salaried,Not Graduate,Rural,Yes,2,0
+2024-05-21,49187.0,16081.0,176756.0,620.0,Salaried,Graduate,Urban,Yes,0,1
+2023-09-12,24238.0,13008.0,72059.0,479.0,Unemployed,Graduate,Semiurban,Yes,2,1
+2024-01-01,62841.0,3324.0,68453.0,540.0,,Graduate,Rural,Yes,2,0
+2024-08-04,43680.0,14437.0,117730.0,429.0,Self-employed,Not Graduate,Urban,Yes,0,0
+2025-04-17,14905.0,7720.0,22500.0,519.0,Salaried,Graduate,Semiurban,No,1,0
+2024-10-25,14368.0,16996.0,45243.0,516.0,Salaried,Graduate,Rural,No,3+,0
+2025-10-18,41908.0,22672.0,144491.0,493.0,Salaried,Graduate,Semiurban,Yes,0,0
+2025-08-08,37364.0,12037.0,100848.0,709.0,Salaried,Graduate,Urban,No,2,0
+2025-04-04,39860.0,3134.0,107317.0,626.0,Salaried,Not Graduate,Urban,Yes,3+,1
+2024-10-22,41548.0,6576.0,78255.0,561.0,Self-employed,Graduate,Semiurban,No,3+,0
+2023-11-14,47765.0,12692.0,106420.0,362.0,Salaried,Not Graduate,Urban,Yes,0,0
+2024-03-27,71055.0,23426.0,253322.0,614.0,Self-employed,Graduate,Urban,Yes,1,1
+2023-05-11,22900.0,9176.0,,396.0,Salaried,Graduate,Urban,Yes,,0
+2024-02-14,22146.0,38686.0,54550.0,473.0,Salaried,Graduate,Urban,Yes,1,0
+2025-10-11,23125.0,11545.0,,528.0,Business,Graduate,Semiurban,Yes,0,1
+2024-04-11,49459.0,27780.0,47541.0,377.0,Business,Graduate,Urban,Yes,0,0
+2023-05-05,,15149.0,105234.0,514.0,Salaried,Graduate,Semiurban,Yes,2,0
+2024-12-14,33282.0,8298.0,47183.0,447.0,Self-employed,Graduate,Urban,No,0,0
+2025-11-20,10658.0,16594.0,21261.0,768.0,Salaried,Not Graduate,Rural,No,0,0
+2025-08-07,16528.0,51420.0,63158.0,773.0,Salaried,Not Graduate,Urban,Yes,0,0
+2023-10-28,26684.0,20459.0,64482.0,302.0,Business,Graduate,Urban,Yes,2,0
+2024-05-12,31047.0,54096.0,48169.0,,Salaried,Graduate,Semiurban,No,1,1
+2024-08-04,33704.0,23590.0,38369.0,652.0,Salaried,Not Graduate,Urban,No,3+,0
+2023-09-29,43097.0,12756.0,,508.0,Self-employed,Graduate,Semiurban,No,2,0
+2023-10-22,35544.0,34051.0,121217.0,558.0,Salaried,Not Graduate,Rural,Yes,3+,1
+2023-09-17,75142.0,15283.0,152290.0,,Salaried,Graduate,Rural,No,3+,0
+2025-12-25,29091.0,12649.0,95186.0,508.0,Salaried,Not Graduate,Urban,No,0,1
+2025-03-27,26258.0,14179.0,88454.0,335.0,Unemployed,Graduate,Semiurban,Yes,1,0
+2025-07-09,54906.0,20459.0,63396.0,505.0,Self-employed,Graduate,Semiurban,No,0,0
+2025-06-13,18131.0,11896.0,,439.0,Salaried,Graduate,Semiurban,Yes,3+,0
+2025-11-16,52278.0,39594.0,202269.0,510.0,Salaried,Graduate,Semiurban,Yes,0,0
+2023-04-26,44641.0,14721.0,93159.0,426.0,Self-employed,Not Graduate,Semiurban,No,1,0
+2025-08-23,38906.0,20893.0,37467.0,382.0,Salaried,Not Graduate,Urban,No,2,0
+2023-03-14,101068.0,17300.0,379467.0,,Self-employed,Graduate,Urban,No,0,1
+2024-06-04,29965.0,10142.0,108705.0,371.0,Business,Graduate,Urban,Yes,2,0
+2024-10-12,131028.0,7965.0,323751.0,689.0,Salaried,Graduate,Semiurban,Yes,0,0
+2024-01-27,37273.0,39594.0,95688.0,695.0,Salaried,Graduate,Urban,No,0,0
+2023-06-10,20903.0,0.0,30886.0,640.0,Salaried,Graduate,Rural,No,1,1
+2023-07-30,43847.0,62183.0,150055.0,802.0,Salaried,Not Graduate,Rural,No,0,0
+2025-06-22,23343.0,21615.0,55919.0,302.0,Salaried,Not Graduate,Rural,No,1,0
+2023-12-16,27904.0,20793.0,25348.0,466.0,Business,Graduate,Semiurban,No,3+,0
+2023-12-06,52489.0,15237.0,156714.0,401.0,Salaried,Graduate,Semiurban,Yes,0,0
+2025-10-08,57272.0,16081.0,220015.0,617.0,Self-employed,Graduate,Urban,Yes,1,1
+2023-06-07,29966.0,7084.0,103481.0,650.0,Self-employed,Graduate,Semiurban,Yes,3+,0
+2025-09-29,72626.0,18810.0,122523.0,794.0,Salaried,Graduate,Rural,Yes,2,1
+2025-10-05,,7810.0,77407.0,509.0,Salaried,Graduate,Semiurban,Yes,0,0
+2024-10-17,92964.0,29721.0,354111.0,429.0,Salaried,Graduate,Urban,No,3+,0
+2023-07-01,56454.0,17266.0,214446.0,809.0,Self-employed,Graduate,Rural,Yes,0,0
+2023-06-20,89312.0,14732.0,223613.0,670.0,,,Rural,No,1,0
+2023-11-08,14996.0,41404.0,42820.0,721.0,Business,Graduate,,Yes,,1
+2024-09-24,35424.0,20881.0,80778.0,545.0,Business,Graduate,Semiurban,No,2,0
+2023-06-18,26190.0,18512.0,56132.0,546.0,Business,Graduate,Rural,No,0,0
+2024-05-13,45052.0,12649.0,53262.0,514.0,Unemployed,Not Graduate,Semiurban,Yes,0,0
+2023-05-07,30813.0,11866.0,34190.0,712.0,Business,Graduate,Semiurban,Yes,2,0
+2024-08-14,38508.0,29158.0,59485.0,,Business,Graduate,Semiurban,Yes,0,0
+2023-01-24,118800.0,11517.0,413097.0,837.0,Business,Graduate,Semiurban,No,1,1
+2025-02-15,38432.0,19559.0,48680.0,396.0,Business,Graduate,Rural,No,2,1
+2023-03-02,52976.0,9143.0,80811.0,554.0,Business,,Urban,No,1,1
+2023-08-02,37133.0,6389.0,94896.0,473.0,Unemployed,Not Graduate,Semiurban,No,0,0
+2023-07-11,43987.0,12692.0,65471.0,,Salaried,Graduate,Semiurban,Yes,0,1
+2025-06-28,42332.0,4548.0,55974.0,675.0,Self-employed,Graduate,Rural,No,3+,1
+2023-02-28,53991.0,25469.0,140518.0,806.0,Self-employed,Graduate,Semiurban,Yes,0,1
+2024-04-15,80091.0,7363.0,,734.0,,Not Graduate,Urban,No,0,0
+2024-10-09,104409.0,22158.0,292733.0,437.0,Salaried,Not Graduate,Rural,No,0,1
+2024-07-19,50026.0,23645.0,186050.0,413.0,Business,Not Graduate,Rural,No,0,0
+2025-01-15,58352.0,15225.0,74876.0,788.0,Business,Graduate,Rural,No,3+,1
+2025-05-29,22405.0,13030.0,83414.0,568.0,Unemployed,Not Graduate,Semiurban,No,0,1
+2024-03-07,40202.0,36138.0,148264.0,353.0,Salaried,Graduate,Urban,No,0,0
+2025-06-25,70768.0,10626.0,244368.0,754.0,Self-employed,Graduate,Semiurban,Yes,1,1
+2023-12-15,67933.0,13008.0,191579.0,657.0,Business,Graduate,Semiurban,Yes,0,0
+2025-12-13,47400.0,41404.0,131984.0,314.0,Unemployed,Not Graduate,Urban,No,0,0
+2024-07-06,68701.0,13422.0,195487.0,731.0,Unemployed,Graduate,Urban,Yes,3+,1
+2025-03-16,55266.0,12037.0,166328.0,634.0,Self-employed,Graduate,Rural,Yes,2,0
+2025-08-16,81648.0,19890.0,69625.0,638.0,Self-employed,Graduate,Rural,Yes,0,1
+2025-05-17,49471.0,26443.0,191250.0,776.0,Salaried,Graduate,Semiurban,No,0,1
+2025-07-20,34696.0,9176.0,92775.0,573.0,Unemployed,Graduate,Urban,No,0,1
+2024-08-10,50752.0,6931.0,167517.0,,Salaried,Graduate,Urban,No,0,0
+2023-02-17,8418.0,12478.0,,640.0,Self-employed,Not Graduate,Urban,No,1,0
+2024-06-23,52083.0,31968.0,43733.0,408.0,Business,Graduate,Urban,No,1,0
+2023-07-18,5672.0,18963.0,13789.0,383.0,Salaried,Graduate,Rural,No,2,1
+2025-08-31,16352.0,34192.0,39621.0,764.0,Salaried,Graduate,Semiurban,Yes,3+,1
+2023-09-17,54094.0,13030.0,118918.0,418.0,Salaried,Graduate,Rural,No,0,0
+2023-09-07,54866.0,18193.0,103537.0,577.0,Business,Not Graduate,Urban,No,3+,1
+2023-10-01,22263.0,43133.0,35608.0,448.0,Self-employed,Graduate,Semiurban,Yes,1,0
+2024-12-04,28520.0,22202.0,70962.0,426.0,Salaried,Graduate,Rural,Yes,0,0
+2024-09-17,89662.0,9419.0,179404.0,629.0,Self-employed,Graduate,Rural,No,2,0
+2025-11-04,32331.0,13576.0,126213.0,742.0,Salaried,Not Graduate,Urban,No,0,1
+2024-03-31,144872.0,8112.0,196065.0,543.0,Business,Graduate,Urban,Yes,1,0
+2023-11-06,42148.0,23571.0,76833.0,376.0,Salaried,Not Graduate,Urban,Yes,2,0
+2023-02-23,52808.0,29404.0,91921.0,434.0,Salaried,Graduate,Rural,No,0,0
+2023-01-08,102671.0,26096.0,260640.0,390.0,Salaried,Graduate,Urban,No,3+,0
+2024-02-14,45345.0,29020.0,108724.0,786.0,Self-employed,Graduate,Urban,No,0,1
+2025-10-10,24312.0,14035.0,69532.0,476.0,Salaried,Graduate,Urban,No,2,1
+2024-07-27,39722.0,22202.0,152533.0,,,Graduate,Urban,No,0,0
+2025-09-05,41374.0,7720.0,70862.0,339.0,Salaried,Graduate,Urban,No,0,0
+2023-04-22,19918.0,27635.0,60090.0,545.0,Salaried,Not Graduate,Urban,Yes,0,0
+2023-04-13,36655.0,19453.0,32261.0,803.0,Salaried,Not Graduate,Semiurban,Yes,3+,1
+2025-07-01,28051.0,27927.0,45994.0,525.0,Salaried,Not Graduate,Semiurban,No,0,0
+2023-04-27,70150.0,8148.0,,658.0,Unemployed,Graduate,Semiurban,Yes,3+,0
+2023-02-26,43003.0,25970.0,38668.0,400.0,Salaried,Graduate,Urban,No,0,0
+2024-03-18,36115.0,6694.0,100275.0,378.0,Unemployed,Not Graduate,,Yes,1,0
+2025-10-09,39799.0,6576.0,118227.0,,Salaried,Graduate,Rural,Yes,0,0
+2025-01-24,47701.0,16594.0,152144.0,336.0,Salaried,Graduate,Rural,Yes,0,1
+2023-04-19,59234.0,6807.0,145303.0,547.0,Salaried,Not Graduate,Urban,Yes,3+,1
+2025-07-05,24347.0,12478.0,66531.0,474.0,Salaried,Graduate,Urban,No,0,0
+2025-07-12,23793.0,12539.0,49190.0,308.0,Business,Graduate,Urban,No,2,0
+2025-05-26,77464.0,5947.0,72197.0,592.0,Self-employed,Not Graduate,Semiurban,No,1,0
+2025-09-15,33631.0,14353.0,37662.0,831.0,Salaried,Graduate,Urban,Yes,1,0
+2023-09-20,19356.0,23298.0,56055.0,338.0,Self-employed,Graduate,Urban,No,1,1
+2025-12-08,53858.0,22770.0,214666.0,749.0,Self-employed,Graduate,Semiurban,Yes,3+,0
+2023-12-18,54440.0,21235.0,46305.0,597.0,Unemployed,Graduate,Rural,Yes,2,0
+2025-05-28,18181.0,22770.0,46985.0,698.0,Unemployed,Not Graduate,Urban,Yes,1,1
+2024-09-26,47869.0,15901.0,153335.0,353.0,Self-employed,Graduate,Rural,Yes,1,0
+2025-05-03,63232.0,19894.0,217877.0,778.0,Business,Graduate,Semiurban,Yes,1,0
+2024-11-18,51840.0,9419.0,131915.0,306.0,Business,Not Graduate,Urban,Yes,,0
+2024-12-04,59730.0,16717.0,166272.0,799.0,Self-employed,Graduate,Urban,Yes,1,1
+2024-11-05,19490.0,14179.0,,662.0,Self-employed,Not Graduate,Rural,No,0,0
+2025-05-03,50618.0,14317.0,179628.0,485.0,Salaried,Graduate,Urban,No,2,1
+2025-03-20,35723.0,39773.0,42558.0,303.0,Business,Graduate,Rural,Yes,3+,0
+2023-05-28,32353.0,10973.0,121770.0,636.0,Unemployed,Graduate,Urban,Yes,3+,0
+2025-06-23,68105.0,16232.0,60154.0,348.0,Salaried,Graduate,Rural,Yes,2,0
+2024-08-09,95187.0,18149.0,330855.0,635.0,Business,Not Graduate,Urban,No,1,0
+2023-12-20,113199.0,10635.0,118357.0,726.0,Unemployed,Not Graduate,Urban,No,2,1
+2024-07-17,,2921.0,123720.0,447.0,Salaried,Not Graduate,Rural,Yes,0,0
+2025-11-24,39721.0,12743.0,32272.0,431.0,Self-employed,Graduate,Rural,Yes,1,0
+2025-07-28,51226.0,5768.0,113969.0,422.0,Unemployed,Not Graduate,Urban,Yes,0,0
+2025-07-01,64328.0,8502.0,120290.0,423.0,Unemployed,Graduate,,Yes,0,0
+2024-05-21,45100.0,16232.0,60036.0,362.0,Salaried,Not Graduate,Rural,Yes,,0
+2025-05-08,45339.0,25469.0,,437.0,Salaried,Graduate,Semiurban,Yes,3+,0
+2024-02-26,66374.0,15149.0,138561.0,663.0,Self-employed,Not Graduate,Urban,No,1,0
+2025-01-21,40839.0,37824.0,132993.0,466.0,Salaried,Graduate,Semiurban,No,0,0
+2024-12-01,28251.0,40533.0,103343.0,730.0,Salaried,Graduate,Semiurban,No,2,1
+2023-10-01,33592.0,6931.0,97021.0,,Salaried,Not Graduate,Urban,Yes,0,1
+2023-10-19,59793.0,23590.0,71639.0,,Salaried,Graduate,Semiurban,Yes,2,0
+2023-03-08,42262.0,19188.0,73758.0,597.0,Self-employed,Graduate,Semiurban,Yes,3+,1
+2023-06-03,50874.0,4672.0,189384.0,474.0,Self-employed,Not Graduate,Semiurban,Yes,0,1
+2024-04-19,60995.0,6576.0,66116.0,,Self-employed,Graduate,Semiurban,Yes,0,1
+2024-06-07,34332.0,22919.0,72164.0,413.0,Business,Graduate,Semiurban,Yes,0,0
+2023-06-30,63955.0,49796.0,244053.0,,Salaried,Graduate,Urban,Yes,0,1
+2024-04-01,51967.0,40541.0,199664.0,549.0,Salaried,Graduate,Rural,Yes,0,1
+2024-10-23,,26835.0,45266.0,,Salaried,Graduate,Urban,No,0,1
+2023-09-12,93271.0,19890.0,273813.0,601.0,Salaried,Not Graduate,Rural,No,0,0
+2024-01-06,32035.0,22770.0,72450.0,740.0,Salaried,Not Graduate,Semiurban,No,0,1
+2024-02-07,16978.0,21093.0,,806.0,Salaried,Graduate,Rural,Yes,0,1
+2024-07-07,23747.0,11044.0,,515.0,Salaried,Graduate,Semiurban,Yes,2,0
+2024-02-06,24063.0,15840.0,30351.0,782.0,Salaried,Graduate,Urban,No,0,1
+2025-03-17,43421.0,35395.0,120078.0,393.0,Self-employed,Not Graduate,Semiurban,No,3+,1
+2023-12-25,36293.0,22158.0,56042.0,,Self-employed,Graduate,Rural,No,0,1
+2024-04-20,35057.0,22770.0,102765.0,398.0,Unemployed,Graduate,Rural,Yes,0,0
+2024-02-20,59328.0,39504.0,,768.0,Business,Not Graduate,Urban,No,0,1
+2023-07-20,50865.0,5516.0,185010.0,515.0,Self-employed,Not Graduate,Rural,No,2,0
+2025-01-20,50203.0,13989.0,171776.0,831.0,Salaried,Graduate,Urban,No,0,0
+2023-09-15,52860.0,14732.0,125652.0,371.0,Self-employed,Graduate,Semiurban,No,1,0
+2023-11-22,59212.0,6340.0,193817.0,,Salaried,Graduate,Rural,Yes,0,0
+2025-05-18,13235.0,9504.0,22071.0,796.0,Salaried,Graduate,Urban,No,3+,1
+2025-11-04,34529.0,5516.0,82235.0,326.0,Salaried,Graduate,Semiurban,No,0,0
+2025-01-04,12719.0,11224.0,18213.0,,Salaried,Graduate,Rural,Yes,0,0
+2025-09-30,43038.0,9786.0,152993.0,,Salaried,Graduate,Urban,Yes,3+,1
+2025-07-24,42085.0,25014.0,144512.0,477.0,Self-employed,Graduate,Rural,Yes,0,0
+2024-06-10,74985.0,4437.0,276461.0,515.0,Business,Graduate,Semiurban,No,0,0
+2025-04-23,81081.0,26760.0,292534.0,641.0,Business,Graduate,Semiurban,Yes,2,0
+2023-12-26,47171.0,9627.0,182585.0,441.0,Self-employed,Not Graduate,Semiurban,No,0,0
+2024-05-19,32042.0,23571.0,49046.0,387.0,Self-employed,Graduate,Urban,No,0,0
+2024-08-09,55096.0,11044.0,208364.0,393.0,Salaried,Not Graduate,Rural,Yes,0,0
+2025-11-17,31560.0,17666.0,82936.0,817.0,Self-employed,Graduate,Urban,Yes,0,0
+2025-07-18,42160.0,9419.0,90728.0,,Self-employed,Graduate,Semiurban,No,3+,1
+2024-06-19,72575.0,7214.0,188201.0,421.0,Salaried,Not Graduate,,No,1,1
+2024-12-15,31046.0,13989.0,58873.0,407.0,Salaried,Graduate,Urban,Yes,1,0
+2023-08-10,65718.0,13989.0,,329.0,Unemployed,Graduate,Urban,No,0,0
+2025-05-30,61241.0,17479.0,96283.0,828.0,Self-employed,Graduate,Semiurban,Yes,2,0
+2024-08-28,24956.0,35395.0,26547.0,689.0,Salaried,Graduate,Semiurban,No,,0
+2024-08-06,72088.0,41404.0,172219.0,719.0,Self-employed,Graduate,Semiurban,No,0,0
+2025-04-19,61958.0,36213.0,225579.0,460.0,Salaried,Graduate,Urban,No,3+,0
+2024-11-24,44625.0,14625.0,125686.0,653.0,Salaried,Graduate,Semiurban,Yes,1,1
+2023-03-21,27743.0,15225.0,68445.0,332.0,Salaried,Graduate,Urban,Yes,,0
+2023-11-12,26303.0,21093.0,57117.0,,Salaried,Graduate,Rural,No,0,1
+2023-07-13,31391.0,14391.0,71763.0,619.0,Self-employed,Graduate,Urban,No,0,0
+2025-03-15,56865.0,10110.0,83574.0,482.0,Salaried,Graduate,Rural,No,2,0
+2023-02-08,24944.0,33331.0,85643.0,691.0,Business,Graduate,Urban,Yes,2,0
+2023-08-10,53671.0,27780.0,77009.0,656.0,Salaried,Graduate,Rural,No,0,0
+2024-10-16,21312.0,11896.0,65922.0,541.0,Self-employed,Graduate,Rural,No,0,1
+2025-01-30,37713.0,7541.0,121887.0,402.0,Self-employed,Graduate,Urban,Yes,2,0
+2024-07-05,44815.0,11517.0,118293.0,312.0,Self-employed,Graduate,Urban,No,0,0
+2025-07-31,161914.0,25014.0,576635.0,816.0,Self-employed,Graduate,Urban,Yes,0,1
+2025-10-03,19781.0,22919.0,34248.0,455.0,Unemployed,Graduate,Urban,No,1,0
+2023-05-25,94808.0,23571.0,343316.0,466.0,Self-employed,Not Graduate,Rural,No,0,0
+2025-11-08,45817.0,18149.0,143596.0,675.0,Business,Not Graduate,Urban,No,0,1
+2024-11-03,52899.0,5516.0,177529.0,440.0,Self-employed,Graduate,Semiurban,Yes,0,0
+2024-11-27,45030.0,21533.0,131787.0,507.0,Salaried,Graduate,Semiurban,No,3+,0
+2023-04-15,53885.0,36138.0,189045.0,,Salaried,Graduate,Semiurban,No,0,1
+2024-11-11,38773.0,25650.0,154236.0,628.0,Salaried,Not Graduate,Rural,No,1,0
+2025-03-05,93876.0,18149.0,201319.0,661.0,Salaried,Not Graduate,Semiurban,Yes,3+,0
+2024-09-27,32825.0,18193.0,111754.0,302.0,Salaried,Graduate,Urban,No,1,0
+2023-04-03,78647.0,22979.0,250306.0,548.0,Salaried,Graduate,,Yes,1,0
+2024-07-26,29602.0,8031.0,66580.0,561.0,Self-employed,Graduate,Urban,No,1,1
+2025-10-21,40817.0,25970.0,153726.0,648.0,Salaried,,Semiurban,No,0,0
+2025-03-03,23398.0,6931.0,48250.0,383.0,Business,Not Graduate,Rural,No,,0
+2023-05-31,54191.0,62166.0,141411.0,387.0,Salaried,Graduate,,No,3+,0
+2025-11-17,93416.0,19855.0,,720.0,Self-employed,Graduate,Rural,No,2,1
+2025-11-15,40435.0,31968.0,61562.0,671.0,Salaried,,Rural,No,0,0
+2023-07-05,37862.0,19559.0,132147.0,746.0,Salaried,Graduate,Urban,No,0,1
+2025-05-26,22856.0,49881.0,47288.0,449.0,Salaried,Not Graduate,Rural,No,3+,0
+2024-03-21,37193.0,3134.0,76657.0,,Self-employed,Graduate,Rural,Yes,0,1
+2024-10-12,17570.0,5112.0,27886.0,450.0,Salaried,Graduate,Urban,Yes,2,1
+2024-05-02,25538.0,11274.0,60606.0,,Unemployed,Graduate,Rural,No,0,1
+2025-05-06,47798.0,12756.0,161491.0,389.0,Salaried,Graduate,Urban,Yes,,0
+2025-12-27,87156.0,2921.0,319385.0,,Self-employed,Not Graduate,Urban,No,2,1
+2025-05-20,197811.0,18067.0,202631.0,483.0,,Graduate,Rural,Yes,1,0
+2025-10-16,30558.0,54096.0,80656.0,742.0,Self-employed,Not Graduate,Semiurban,Yes,0,0
+2025-11-01,92913.0,7517.0,213261.0,482.0,Salaried,Graduate,Rural,No,2,0
+2023-04-09,48246.0,15237.0,133434.0,,Salaried,Graduate,Semiurban,No,0,1
+2023-10-05,38825.0,26443.0,86630.0,550.0,Salaried,Graduate,Rural,Yes,0,1
+2025-03-01,53526.0,14967.0,111102.0,334.0,Salaried,Graduate,Urban,Yes,1,0
+2024-10-08,43654.0,12478.0,100842.0,404.0,Salaried,Graduate,Rural,No,0,0
+2023-02-24,44834.0,7084.0,119366.0,676.0,Unemployed,Graduate,Urban,Yes,,0
+2023-04-15,33706.0,12189.0,81000.0,406.0,Salaried,,Rural,Yes,0,0
+2024-07-23,19556.0,35395.0,45191.0,451.0,Salaried,Graduate,Rural,No,0,0
+2024-11-05,18052.0,3082.0,61685.0,598.0,Unemployed,Graduate,Semiurban,No,3+,0
+2023-07-03,60433.0,51420.0,,439.0,Salaried,Graduate,Semiurban,No,0,0
+2023-07-07,36236.0,18810.0,68573.0,371.0,Salaried,Not Graduate,Urban,No,1,1
+2023-05-22,30399.0,26443.0,102197.0,643.0,Self-employed,Not Graduate,Rural,No,1,0
+2024-09-10,42390.0,29867.0,149708.0,679.0,Unemployed,Graduate,Rural,No,3+,1
+2023-01-09,65330.0,9143.0,84352.0,703.0,Self-employed,Not Graduate,Semiurban,Yes,1,1
+2024-09-18,46593.0,14353.0,124151.0,820.0,Salaried,Not Graduate,Semiurban,Yes,2,0
+2024-06-05,29412.0,20307.0,,368.0,Unemployed,Not Graduate,Urban,Yes,0,0
+2024-05-25,82823.0,62183.0,262164.0,535.0,Salaried,Graduate,Urban,No,0,1
+2025-01-13,100564.0,38933.0,157293.0,428.0,Unemployed,Graduate,Urban,No,3+,0
+2024-07-26,55382.0,7003.0,163293.0,796.0,Business,Graduate,Rural,Yes,3+,1
+2025-03-07,72079.0,19026.0,116508.0,,Unemployed,Not Graduate,Semiurban,No,1,0
+2025-04-16,83540.0,17231.0,203475.0,354.0,Salaried,Not Graduate,Urban,Yes,1,0
+2025-10-04,78555.0,34454.0,301311.0,681.0,Salaried,Graduate,Semiurban,No,1,0
+2025-05-25,59145.0,5650.0,119484.0,323.0,Self-employed,Graduate,Urban,Yes,0,1
+2024-07-20,58635.0,26304.0,211225.0,,Self-employed,Not Graduate,Rural,Yes,3+,0
+2024-06-22,,18810.0,222262.0,697.0,Self-employed,Not Graduate,Semiurban,Yes,2,0
+2023-09-16,23074.0,12189.0,83055.0,578.0,Unemployed,Graduate,Urban,Yes,1,1
+2024-10-18,62032.0,35395.0,82550.0,719.0,Self-employed,Graduate,Rural,No,0,0
+2023-06-02,20016.0,19871.0,68513.0,614.0,Salaried,,Urban,Yes,0,0
+2025-10-16,27254.0,22865.0,24607.0,764.0,Salaried,Graduate,Semiurban,Yes,0,1
+2025-07-14,,14437.0,177899.0,609.0,Salaried,Graduate,Rural,No,2,1
+2023-05-12,66978.0,23426.0,240206.0,331.0,Salaried,Not Graduate,Rural,Yes,1,0
+2025-05-10,95613.0,24168.0,287222.0,339.0,Salaried,Not Graduate,Rural,No,0,0
+2023-05-09,36337.0,38933.0,91016.0,728.0,Business,Graduate,Semiurban,No,1,0
+2025-02-28,22388.0,5516.0,45698.0,321.0,Self-employed,Graduate,Rural,No,3+,0
+2023-04-07,36966.0,8648.0,125660.0,507.0,Self-employed,Graduate,Semiurban,No,0,0
+2024-06-18,44628.0,19871.0,137034.0,308.0,Salaried,Graduate,Urban,Yes,1,0
+2024-12-21,44066.0,12478.0,101303.0,467.0,Self-employed,Graduate,Semiurban,No,1,0
+2025-03-09,78710.0,34519.0,287760.0,627.0,Business,Graduate,Rural,No,0,1
+2024-04-03,34589.0,8783.0,53123.0,395.0,Business,,Semiurban,No,1,1
+2025-10-06,51206.0,8948.0,68885.0,556.0,Self-employed,Graduate,Urban,No,1,0
+2025-04-27,24496.0,5288.0,69984.0,848.0,Business,Graduate,Semiurban,Yes,0,1
+2023-08-17,54051.0,3324.0,211360.0,338.0,Self-employed,Not Graduate,Rural,Yes,0,0
+2025-01-04,42265.0,5516.0,67253.0,335.0,Salaried,Graduate,Semiurban,No,3+,0
+2025-03-10,,19855.0,44665.0,449.0,Business,Graduate,Semiurban,No,0,0
+2024-01-01,37060.0,14553.0,46191.0,755.0,Salaried,Not Graduate,Semiurban,Yes,1,0
+2025-03-19,38128.0,5703.0,135499.0,523.0,Salaried,Graduate,Rural,Yes,1,1
+2025-09-10,36367.0,17666.0,55440.0,652.0,Salaried,Graduate,Urban,Yes,2,1
+2025-06-13,111774.0,82988.0,269394.0,318.0,Self-employed,Graduate,Rural,Yes,2,0
+2025-04-14,39969.0,11191.0,158709.0,705.0,Self-employed,Graduate,Rural,Yes,2,0
+2024-11-25,36896.0,23048.0,30950.0,337.0,,Graduate,Rural,No,1,0
+2023-10-24,13312.0,22672.0,34355.0,692.0,Salaried,Graduate,Semiurban,No,0,1
+2025-05-20,25801.0,26835.0,62937.0,381.0,Salaried,Graduate,Semiurban,No,0,0
+2024-02-03,36509.0,29867.0,123540.0,772.0,Business,Graduate,Rural,Yes,0,1
+2024-08-05,28934.0,12539.0,56042.0,463.0,,Graduate,Semiurban,No,0,0
+2023-12-11,90214.0,17666.0,190631.0,,Unemployed,,Urban,No,0,0
+2023-12-09,38534.0,8298.0,51535.0,485.0,Salaried,Graduate,Rural,No,0,0
+2023-06-22,85703.0,5112.0,271731.0,300.0,Self-employed,Graduate,Urban,Yes,0,0
+2025-11-18,43649.0,27370.0,144525.0,390.0,Self-employed,Not Graduate,Semiurban,Yes,0,0
+2023-06-11,43065.0,14994.0,53285.0,,Business,Graduate,Rural,Yes,0,1
+2023-04-05,40181.0,16097.0,82735.0,465.0,Salaried,Graduate,Urban,No,2,0
+2025-10-22,42281.0,15319.0,154634.0,494.0,Unemployed,Graduate,Urban,Yes,1,0
+2024-08-30,108590.0,12532.0,87813.0,744.0,Self-employed,Graduate,Semiurban,No,2,1
+2024-04-24,11781.0,31174.0,20688.0,368.0,,Not Graduate,Urban,Yes,1,0
+2025-03-18,14033.0,19559.0,36151.0,518.0,Self-employed,Graduate,Semiurban,No,3+,0
+2024-02-24,31296.0,36138.0,58495.0,402.0,Salaried,Graduate,Semiurban,Yes,2,0
+2023-05-21,42531.0,9881.0,,566.0,Self-employed,Not Graduate,Urban,Yes,0,0
+2025-03-10,61670.0,31174.0,140122.0,482.0,Salaried,Not Graduate,Urban,No,3+,1
+2023-07-12,54732.0,10116.0,75578.0,325.0,Salaried,Graduate,Rural,No,0,0
+2024-08-28,34155.0,19433.0,85210.0,338.0,Self-employed,Graduate,Semiurban,No,1,0
+2025-11-05,73900.0,9777.0,226239.0,769.0,Self-employed,Graduate,Semiurban,Yes,2,1
+2025-10-22,74355.0,14595.0,196367.0,331.0,Salaried,Graduate,Rural,Yes,0,0
+2024-01-31,46688.0,64150.0,51261.0,731.0,Salaried,Graduate,Urban,Yes,1,0
+2025-05-04,71644.0,19890.0,250905.0,804.0,Salaried,Graduate,Semiurban,No,,1
+2024-11-01,49019.0,10642.0,66662.0,556.0,,Not Graduate,Semiurban,Yes,0,0
+2024-06-08,30983.0,33174.0,100614.0,471.0,Self-employed,Graduate,Semiurban,Yes,0,1
+2023-06-03,61932.0,5947.0,121003.0,727.0,Salaried,Graduate,Semiurban,No,0,1
+2024-02-17,44839.0,33174.0,148186.0,,Business,Graduate,Rural,Yes,,1
+2024-12-14,42224.0,20162.0,61650.0,366.0,Salaried,Graduate,Urban,Yes,1,0
+2025-12-16,94857.0,8562.0,132545.0,831.0,Salaried,Graduate,Semiurban,Yes,1,1
+2023-01-06,,16232.0,26200.0,819.0,Business,Not Graduate,Urban,No,1,1
+2025-02-24,19347.0,17266.0,17517.0,378.0,Salaried,Graduate,Semiurban,Yes,2,0
+2025-07-15,21963.0,28277.0,33405.0,,Salaried,Graduate,Rural,Yes,0,1
+2025-11-07,34552.0,23645.0,107693.0,693.0,Unemployed,Graduate,Rural,Yes,0,1
+2024-04-09,36679.0,29652.0,127629.0,342.0,Unemployed,Graduate,Semiurban,No,2,0
+2023-05-10,18416.0,14967.0,19494.0,631.0,Self-employed,Graduate,Rural,No,3+,0
+2023-10-24,24543.0,6116.0,88911.0,335.0,Salaried,Not Graduate,Urban,Yes,0,0
+2025-07-20,26279.0,12168.0,88089.0,680.0,Self-employed,Graduate,Urban,Yes,0,1
+2025-08-19,163013.0,9345.0,584074.0,427.0,Unemployed,Graduate,Semiurban,Yes,2,0
+2024-11-28,113659.0,20259.0,344952.0,353.0,Unemployed,Not Graduate,Semiurban,No,3+,0
+2023-05-15,33642.0,6402.0,99489.0,336.0,Salaried,Graduate,Urban,Yes,0,0
+2023-05-14,34545.0,17479.0,85682.0,403.0,Salaried,Not Graduate,Rural,Yes,,1
+2024-06-07,22425.0,34454.0,64784.0,597.0,Salaried,Graduate,Urban,Yes,,1
+2024-10-06,14773.0,14020.0,55268.0,342.0,Salaried,Graduate,Semiurban,No,1,0
+2023-02-05,39566.0,7720.0,44380.0,742.0,Self-employed,Not Graduate,Rural,No,3+,1
+2025-01-21,24372.0,27370.0,44124.0,632.0,Salaried,Graduate,Rural,No,2,0
+2024-08-19,40269.0,22780.0,41552.0,,Salaried,Graduate,Urban,Yes,0,0
+2023-01-14,17499.0,19045.0,66905.0,,Salaried,Graduate,Rural,Yes,1,0
+2023-04-15,27748.0,16996.0,61735.0,662.0,Self-employed,Graduate,Urban,Yes,2,0
+2024-05-12,45787.0,31174.0,135580.0,670.0,Salaried,Graduate,Rural,Yes,1,0
+2025-03-02,51607.0,11734.0,180190.0,395.0,Salaried,Graduate,Rural,No,2,1
+2025-06-22,53083.0,7084.0,210803.0,691.0,Salaried,Graduate,Urban,No,0,0
+2024-04-17,20409.0,25593.0,26893.0,608.0,,Graduate,Rural,Yes,0,0
+2023-11-20,67513.0,22909.0,226738.0,842.0,Salaried,Graduate,Rural,No,1,0
+2025-11-26,27170.0,31174.0,,563.0,Self-employed,Graduate,Semiurban,Yes,1,0
+2024-05-17,59759.0,12743.0,57154.0,673.0,Salaried,Graduate,,No,3+,1
+2023-12-12,41946.0,20448.0,134776.0,487.0,Salaried,Graduate,Semiurban,No,1,0
+2024-04-29,19791.0,26304.0,38298.0,322.0,Salaried,Graduate,Rural,Yes,0,1
